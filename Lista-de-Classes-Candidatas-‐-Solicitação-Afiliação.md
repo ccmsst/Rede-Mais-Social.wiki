@@ -1,2 +1,2 @@
 ## 
-# Lista de Classe Candidata:
+# Lista de Classes Candidatas
