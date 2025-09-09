@@ -1,1 +1,2 @@
 ## Caso de Uso - Rede Mais Social
+O sistema de Rede Mais Social funciona como uma plataforma digital que conecta voluntários a Organizações Não Governamentais (ONGs), facilitando o processo de afiliação, busca por oportunidades de voluntariado e captação de ajuda.
