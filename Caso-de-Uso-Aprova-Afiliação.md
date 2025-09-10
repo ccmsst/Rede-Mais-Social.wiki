@@ -2,7 +2,7 @@
 ## 
 ## Protótipo-Sequencia de Telas
 *：um fluxo de tela alternativo para quando houver dois casos possíveis. 
-
+**: um fluxo de tela depois de terminar fluxo alternativo. 
 Botão com cor cinza: significa que está clicado ou está nessa página. 
 
 Tela 1 - Candidato informa seu email e CPF/CNPJ e solicita afiliação
@@ -12,6 +12,9 @@ Tela 1 - Candidato informa seu email e CPF/CNPJ e solicita afiliação
 *Tela 2 - Email ou CPF/CNPJ Encontrado
 
 ![alt](url)
+
+
+**Volta pra Tela 1
 
 Tela 2 - Sistema exibe formulário de identificação e candidato preenche
 
