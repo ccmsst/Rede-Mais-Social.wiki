@@ -29,10 +29,15 @@ Tela 2 - Sistema exibe formulário de identificação e candidato preenche
 
 ![alt](url)
 
-*Tela 2.1 - Sistema informa que existem campos do formulário inconsistentes e os marca vermelho
+*Tela 2.1 - No caso do candidato é CNPJ
 
 ![alt](url)
 
+**Continua na Tela 2
+
+*Tela 2.2 - Sistema informa que existem campos do formulário inconsistentes e os marca vermelho
+
+![alt](url).. 
 
 **Continua na Tela 2
 
