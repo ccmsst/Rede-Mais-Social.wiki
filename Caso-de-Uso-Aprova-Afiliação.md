@@ -5,7 +5,11 @@ Tela 1 - Candidato informa seu email e CPF/CNPJ e solicita afiliação
 
 ![alt](url)
 
-Tela 2 - Sistema exibe formulário de identificação e candidato preenche
+Tela 2.1 - Email ou CPF/CNPJ Encontrado
+
+
+
+Tela 2.2 - Sistema exibe formulário de identificação e candidato preenche
 
 ![alt](url)
 
