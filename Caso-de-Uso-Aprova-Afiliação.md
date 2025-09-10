@@ -29,9 +29,7 @@ Tela 2 - Sistema exibe formulário de identificação e candidato preenche
 
 ![alt](url)
 
-*Tela 3 - Sistema informa que existem 
-campos do formulário inconsistentes e os marca 
-vermelho
+*Tela 2.1 - Sistema informa que existem campos do formulário inconsistentes e os marca vermelho
 
 ![alt](url)
 
@@ -43,7 +41,15 @@ Perfil, Habilidades e Interesses e candidato preenche
 
 ![alt](url)
 
+*Tela 3.1 - Sistema informa que existem campos do formulário inconsistentes e os marca vermelho
 
+![alt](url)
 
+**Continua na Tela 3
 
+Tela 4 - Sistema exibe termo de compromisso com a plataforma 
+da Rede mais Social e candidato aceita o termo
 
+![alt](url)
+
+*Tela 4.1 - 
