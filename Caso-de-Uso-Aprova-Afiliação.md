@@ -10,6 +10,8 @@
 
 Botão com cor cinza: significa que está clicado ou está nessa página. 
 
+Botão com cor verde/vermelha: botões podem ser clicados. 
+
 **Protótipo**
 
 Tela 1 - Candidato informa seu email e CPF/CNPJ e solicita afiliação
