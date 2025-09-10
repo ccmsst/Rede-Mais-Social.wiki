@@ -27,10 +27,21 @@ Tela 2 - Sistema exibe formulário de identificação e candidato preenche
 
 ![alt](url)
 
+*Tela 3 - Sistema informa que existem 
+campos do formulário inconsistentes e os marca 
+vermelho
+
+![alt](url)
+
+
+**Continua na Tela 2
+
 Tela 3 - Sistema exibe formulário de 
 Perfil, Habilidades e Interesses e candidato preenche
 
 ![alt](url)
+
+
 
 
 
