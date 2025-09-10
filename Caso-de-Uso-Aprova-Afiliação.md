@@ -1,10 +1,16 @@
 # Caso de Uso Aprova Afiliação – Voluntário
 ## 
 ## Protótipo-Sequencia de Telas
-Tela 1- Candidato informa seu email e CPF/CNPJ e solicita afiliação
+Tela 1 - Candidato informa seu email e CPF/CNPJ e solicita afiliação
 
+![alt](url)
 
-Tela 2- Sistema exibe formulário de identificação e candidato preenche
+Tela 2 - Sistema exibe formulário de identificação e candidato preenche
 
+![alt](url)
 
+Tela 3 - Sistema exibe formulário de 
+Perfil, Habilidades e Interesses e candidato preenche
+
+![alt](url)
 
