@@ -1,9 +1,16 @@
 # Caso de Uso Aprova Afiliação – Voluntário
 ## 
 ## Protótipo-Sequencia de Telas
+
+**Descrição de alguns caracteres/pontos especiais**
+
 *：um fluxo de tela alternativo para quando houver dois casos possíveis. 
+
 **: um fluxo de tela depois de terminar fluxo alternativo. 
+
 Botão com cor cinza: significa que está clicado ou está nessa página. 
+
+**Protótipo**
 
 Tela 1 - Candidato informa seu email e CPF/CNPJ e solicita afiliação
 
