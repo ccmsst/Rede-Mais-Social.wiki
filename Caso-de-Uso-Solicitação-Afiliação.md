@@ -15,18 +15,20 @@ Botão com cor verde/vermelha: botões podem ser clicados.
 
 Tela 1 - Candidato informa seu email e CPF/CNPJ e solicita afiliação
 
-![alt](url)
+![retouch_2025091008560935](https://github.com/user-attachments/assets/b58cc3fb-41e0-4be6-8514-79b837a08b6d)
+
 
 *Tela 2 - Email ou CPF/CNPJ Encontrado
 
-![alt](url)
+
+![retouch_2025091010590020](https://github.com/user-attachments/assets/4fe7a8bd-82cd-453a-8a28-57376ee473ef)
 
 
 **Volta pra Tela 1
 
 Tela 2 - Sistema exibe formulário de identificação e candidato preenche
 
-![alt](url)
+![retouch_2025091008274928](https://github.com/user-attachments/assets/2e5da925-1d77-42fd-b52c-4928faa2ad45)
 
 *Tela 2.1 - No caso do candidato é CNPJ
 
@@ -35,15 +37,16 @@ Tela 2 - Sistema exibe formulário de identificação e candidato preenche
 **Continua na Tela 2
 
 *Tela 2.2 - Sistema informa que existem campos do formulário inconsistentes e os marca vermelho
-
-![alt](url).. 
+ 
+![retouch_2025091012372439](https://github.com/user-attachments/assets/4fc4a3c1-1def-4472-a92a-cbe5afff2b40)
 
 **Continua na Tela 2
 
 Tela 3 - Sistema exibe formulário de 
 Perfil, Habilidades e Interesses e candidato preenche
 
-![alt](url)
+![retouch_2025091012494243](https://github.com/user-attachments/assets/5d81fa12-1708-48bc-a409-cf502e4f3040)
+
 
 *Tela 3.1 - Sistema informa que existem campos do formulário inconsistentes e os marca vermelho
 
