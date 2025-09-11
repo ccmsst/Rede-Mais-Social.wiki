@@ -116,7 +116,14 @@ Tela 6 - Sistema informa a situação do candidato que está esperando a aprova�
 *Tela 2 - Perfil Detalhado do Candidato
 
 <img width="285" height="596" alt="image" src="https://github.com/user-attachments/assets/990c9194-8c4f-4258-913a-d37f45a303fa" />
-<img width="284" height="601" alt="image" src="https://github.com/user-attachments/assets/0ef99197-5c16-43b8-aba7-5b2d34a567c8" />
+
+*Tela 2.1 - analise e solicita aprovação
+
+<img width="283" height="600" alt="image" src="https://github.com/user-attachments/assets/5ab4d2ec-fbfe-4135-ba4b-5b4a827758fd" />
+
+*Tela 2.2 -muda situação do candidato a Voluntário para aprovado e armazena
+
+<img width="286" height="601" alt="image" src="https://github.com/user-attachments/assets/5ba9440e-5b25-4ff4-a336-779f253ff569" />
 
 *Tela 3 - Definição de Perfil e Recomendações
 
