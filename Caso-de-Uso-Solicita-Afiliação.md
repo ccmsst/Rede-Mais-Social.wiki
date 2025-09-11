@@ -1,4 +1,4 @@
-# Caso de Solicitação Afiliação - Visão Voluntária
+****# Caso de Solicitação Afiliação - Visão Voluntária
 
 ## Caso de Uso
 
@@ -108,5 +108,16 @@ Tela 5 - O candidato aceita o termo Sistema exibe mensagem solicitando a valida�
 Tela 6 - Sistema informa a situação do candidato que está esperando a aprovação de sua afiliação pela Rede Mais Social e deve receber liberação em breve
 
 ![retouch_2025091107372749](https://github.com/user-attachments/assets/4a3c4482-f568-4c32-95b6-f766ccbbae6e)
+
+*Tela 1 -Lista de Candidatos Pendentes
+<img width="280" height="599" alt="image" src="https://github.com/user-attachments/assets/a50202ef-7369-4a2d-a247-b24d784fa0d6" />
+
+*Tela 2 - Perfil Detalhado do Candidato
+<img width="285" height="596" alt="image" src="https://github.com/user-attachments/assets/990c9194-8c4f-4258-913a-d37f45a303fa" />
+
+*Tela 3 - Definição de Perfil e Recomendações
+<img width="285" height="601" alt="image" src="https://github.com/user-attachments/assets/6b28e31b-7373-45ae-86f1-84aa0768ba55" />
+
+*Tela 4 - Confirmação e Credenciais
 
 
