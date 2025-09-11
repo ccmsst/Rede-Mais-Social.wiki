@@ -60,4 +60,32 @@ da Rede mais Social e candidato aceita o termo
 
 ![alt](url)
 
-*Tela 4.1 - 
+*Tela 4.1 - Caso o candidato rejeitou o termo de compromisso
+
+![alt](url)
+
+**Volta para Tela 1
+
+Tela 5 - Sistema exibe mensagem solicitando a validação do e-mail 
+informado
+
+![alt](url)
+
+*Tela 5.1 - Candidato Não acessa Link de Validação no prazo
+
+![alt](url)
+
+**Ir para Tela 5.2
+
+*Tela 5.2 - Sistema exibe mensagem 
+avisando que está fora do prazo e solicitando a validação do e-mail 
+informado novamente
+
+![alt](url)
+
+**Volta para Tela 5
+
+Tela 6 - Sistema informa a situação do candidato que está esperando a aprovação de sua afiliação pela Rede Mais Social e deve receber liberação em breve
+
+![alt](url)
+
