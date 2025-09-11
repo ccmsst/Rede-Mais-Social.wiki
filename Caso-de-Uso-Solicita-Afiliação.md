@@ -109,26 +109,6 @@ Tela 6 - Sistema informa a situação do candidato que está esperando a aprova�
 
 ![retouch_2025091107372749](https://github.com/user-attachments/assets/4a3c4482-f568-4c32-95b6-f766ccbbae6e)
 
-*Tela 1 -Lista de Candidatos Pendentes
 
-<img width="285" height="596" alt="image" src="https://github.com/user-attachments/assets/edb8829d-065d-4b8a-8906-da9b3d7fb61a" />
-
-*Tela 2 - Perfil Detalhado do Candidato
-
-<img width="285" height="596" alt="image" src="https://github.com/user-attachments/assets/990c9194-8c4f-4258-913a-d37f45a303fa" />
-
-*Tela 2.1 - analise e solicita aprovação
-
-<img width="275" height="599" alt="image" src="https://github.com/user-attachments/assets/30e2462c-de6b-4c43-af70-644aa77ac1af" />
-
-*Tela 2.2 -muda situação do candidato a Voluntário para aprovado e armazena
-
-<img width="280" height="600" alt="image" src="https://github.com/user-attachments/assets/40efd867-5791-452d-af94-9564e88b9027" />
-
-*Tela 3 - Definição de Perfil e Recomendações
-
-<img width="288" height="604" alt="image" src="https://github.com/user-attachments/assets/6450f573-09b9-45b3-93b5-0bf2df9cd445" />
-
-*Tela 4 - Confirmação e Credenciais
 
 
