@@ -1,6 +1,6 @@
 ## Lista de Classes Candidatas
 
-### Xuanjun Jin(RA:10436456) 
+**Feito por Xuanjun Jin(RA:10436456)** 
 
 1. Candidatos
 2. Plataforma
