@@ -110,7 +110,7 @@ Tela 6 - Sistema informa a situação do candidato que está esperando a aprova�
 ![retouch_2025091107372749](https://github.com/user-attachments/assets/4a3c4482-f568-4c32-95b6-f766ccbbae6e)
 
 *Tela 1 -Lista de Candidatos Pendentes
-<img width="280" height="599" alt="image" src="https://github.com/user-attachments/assets/a50202ef-7369-4a2d-a247-b24d784fa0d6" />
+<img width="285" height="596" alt="image" src="https://github.com/user-attachments/assets/edb8829d-065d-4b8a-8906-da9b3d7fb61a" />
 
 *Tela 2 - Perfil Detalhado do Candidato
 <img width="285" height="596" alt="image" src="https://github.com/user-attachments/assets/990c9194-8c4f-4258-913a-d37f45a303fa" />
