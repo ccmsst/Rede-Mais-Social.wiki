@@ -1,4 +1,29 @@
 # Caso de Solicitação Afiliação - Visão Voluntária
+
+## Caso de Uso
+
+<img width="705" height="282" alt="image" src="https://github.com/user-attachments/assets/93d60534-bb07-44b6-a2db-627ca3980859" />
+
+### Fluxo Principal
+
+<img width="565" height="696" alt="image" src="https://github.com/user-attachments/assets/69da96e6-2cb9-4d75-b81f-5634ccad15e9" />
+
+### Fluxos alternativos
+
+-
+
+<img width="571" height="173" alt="image" src="https://github.com/user-attachments/assets/f54535df-8165-4dec-8866-26eee0f64c9f" />
+
+-
+
+<img width="495" height="752" alt="image" src="https://github.com/user-attachments/assets/d27ba15e-9bc0-4f44-9ecd-7731a75c9d47" />
+
+-
+
+<img width="480" height="72" alt="image" src="https://github.com/user-attachments/assets/c3d8a59e-9379-4fa8-9523-7ce186ea8dac" />
+
+
+
 ## Protótipo-Sequência de Telas
 
 **Feito por Xuanjun Jin(RA: 10436456)**
