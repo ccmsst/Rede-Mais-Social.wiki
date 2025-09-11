@@ -22,6 +22,9 @@
 
 <img width="480" height="72" alt="image" src="https://github.com/user-attachments/assets/c3d8a59e-9379-4fa8-9523-7ce186ea8dac" />
 
+### Regra de Negócio Caso de Uso - Solicitação de Afiliação
+
+<img width="487" height="122" alt="image" src="https://github.com/user-attachments/assets/595819cb-e1a3-4175-8814-2adc9bccd4ff" />
 
 
 ## Protótipo-Sequência de Telas
