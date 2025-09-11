@@ -1,6 +1,8 @@
 # Caso de Solicitação Afiliação - Visão Voluntária
 ## Protótipo-Sequência de Telas
 
+**Feito por Xuanjun Jin(RA: 10436456)**
+
 **Descrição de alguns caracteres/pontos especiais**
 
 *：um fluxo de tela alternativo para quando houver dois casos possíveis. 
@@ -32,7 +34,7 @@ Tela 2 - Sistema exibe formulário de identificação e candidato preenche
 
 *Tela 2.1 - No caso do candidato é CNPJ
 
-![alt](url)
+![retouch_2025091015403689](https://github.com/user-attachments/assets/ff8a9760-3776-4a26-ab38-a464bda4311a)
 
 **Continua na Tela 2
 
@@ -55,37 +57,28 @@ Perfil, Habilidades e Interesses e candidato preenche
 
 **Continua na Tela 3
 
-Tela 4 - Sistema exibe termo de compromisso com a plataforma 
-da Rede mais Social e candidato aceita o termo
+Tela 4 - Sistema exibe termo de compromisso com a plataforma da Rede mais Social 
 
-![alt](url)
+![retouch_2025091016140704](https://github.com/user-attachments/assets/f3e4c079-3337-4b01-a38d-812a804c6c5f)
 
 *Tela 4.1 - Caso o candidato rejeitou o termo de compromisso
 
-![alt](url)
+![retouch_2025091107443991](https://github.com/user-attachments/assets/d93bedb7-ae4a-4722-9f01-a2486cdb41cc)
 
 **Volta para Tela 1
 
-Tela 5 - Sistema exibe mensagem solicitando a validação do e-mail 
-informado
+Tela 5 - O candidato aceita o termo Sistema exibe mensagem solicitando a validação do e-mail informado
 
-![alt](url)
+![retouch_2025091107400474](https://github.com/user-attachments/assets/4f93e88d-75ca-47ed-8721-54c9e8d1d592)
 
-*Tela 5.1 - Candidato Não acessa Link de Validação no prazo
+*Tela 5.1 - Sistema exibe mensagem avisando que está fora do prazo e solicitando a validação do e-mail informado novamente
 
-![alt](url)
-
-**Ir para Tela 5.2
-
-*Tela 5.2 - Sistema exibe mensagem 
-avisando que está fora do prazo e solicitando a validação do e-mail 
-informado novamente
-
-![alt](url)
+![retouch_2025091107505451](https://github.com/user-attachments/assets/cafc19f4-e3dd-4e4a-b0e6-2d678f186612)
 
 **Volta para Tela 5
 
 Tela 6 - Sistema informa a situação do candidato que está esperando a aprovação de sua afiliação pela Rede Mais Social e deve receber liberação em breve
 
-![alt](url)
+![retouch_2025091107372749](https://github.com/user-attachments/assets/4a3c4482-f568-4c32-95b6-f766ccbbae6e)
+
 
