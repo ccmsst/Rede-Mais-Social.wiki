@@ -16,7 +16,7 @@
 
 <img width="492" height="285" alt="image" src="https://github.com/user-attachments/assets/77b9c0d3-587c-4fae-af71-84882533fdfe" />
 
-## Regra de Negócio Caso de Uso - Aprovação de Afiliação
+### Regra de Negócio Caso de Uso - Aprovação de Afiliação
 
 <img width="472" height="82" alt="image" src="https://github.com/user-attachments/assets/a5ad5ae8-d840-427f-a0dc-9ec26f9dc68b" />
 
