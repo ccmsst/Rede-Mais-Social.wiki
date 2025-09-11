@@ -119,15 +119,15 @@ Tela 6 - Sistema informa a situação do candidato que está esperando a aprova�
 
 *Tela 2.1 - analise e solicita aprovação
 
-<img width="283" height="600" alt="image" src="https://github.com/user-attachments/assets/5ab4d2ec-fbfe-4135-ba4b-5b4a827758fd" />
+<img width="275" height="599" alt="image" src="https://github.com/user-attachments/assets/30e2462c-de6b-4c43-af70-644aa77ac1af" />
 
 *Tela 2.2 -muda situação do candidato a Voluntário para aprovado e armazena
 
-<img width="286" height="601" alt="image" src="https://github.com/user-attachments/assets/5ba9440e-5b25-4ff4-a336-779f253ff569" />
+<img width="280" height="600" alt="image" src="https://github.com/user-attachments/assets/40efd867-5791-452d-af94-9564e88b9027" />
 
 *Tela 3 - Definição de Perfil e Recomendações
 
-<img width="286" height="605" alt="image" src="https://github.com/user-attachments/assets/2c8f6bf1-754b-405e-af3a-43fc6af7f4bf" />
+<img width="288" height="604" alt="image" src="https://github.com/user-attachments/assets/6450f573-09b9-45b3-93b5-0bf2df9cd445" />
 
 *Tela 4 - Confirmação e Credenciais
 
