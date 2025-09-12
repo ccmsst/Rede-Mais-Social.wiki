@@ -43,7 +43,17 @@ Tela 2 - Perfil Detalhado do Candidato
 
 <img width="288" height="599" alt="image" src="https://github.com/user-attachments/assets/f6576887-e9cd-4f21-a1f1-d65ebbdf591b" />
 
-*Tela 2.3 -Candidato Reprovado
+*Tela 2.3 -Solicita Reprovação
+
+<img width="285" height="596" alt="image" src="https://github.com/user-attachments/assets/9661b337-5e24-4435-a403-172f3516e2b3" />
+
+*Tela 2.3 - Mostra mensagem que o voluntario está reprovado
+
+<img width="283" height="596" alt="image" src="https://github.com/user-attachments/assets/2a1d39a9-b854-4f0e-bdaa-a2e471dc58cb" />
+
+*Tela de Confirmação de Reprovação
+
+<img width="284" height="598" alt="image" src="https://github.com/user-attachments/assets/a78192ef-4cd3-413a-af1c-b57887277d30" />
 
 Tela 3 - Definição de Perfil e Recomendações
 
