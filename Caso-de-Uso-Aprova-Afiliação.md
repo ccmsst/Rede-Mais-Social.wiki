@@ -23,11 +23,11 @@
 
 ## Protótipo-Sequencia de Telas
 
-*Tela 1 -Lista de Candidatos Pendentes
+Tela 1 -Lista de Candidatos Pendentes
 
 <img width="285" height="596" alt="image" src="https://github.com/user-attachments/assets/edb8829d-065d-4b8a-8906-da9b3d7fb61a" />
 
-*Tela 2 - Perfil Detalhado do Candidato
+Tela 2 - Perfil Detalhado do Candidato
 
 <img width="285" height="596" alt="image" src="https://github.com/user-attachments/assets/990c9194-8c4f-4258-913a-d37f45a303fa" />
 
@@ -39,8 +39,8 @@
 
 <img width="280" height="600" alt="image" src="https://github.com/user-attachments/assets/40efd867-5791-452d-af94-9564e88b9027" />
 
-*Tela 3 - Definição de Perfil e Recomendações
+Tela 3 - Definição de Perfil e Recomendações
 
 <img width="288" height="604" alt="image" src="https://github.com/user-attachments/assets/6450f573-09b9-45b3-93b5-0bf2df9cd445" />
 
-*Tela 4 - Confirmação e Credenciais
+Tela 4 - Confirmação e Credenciais
