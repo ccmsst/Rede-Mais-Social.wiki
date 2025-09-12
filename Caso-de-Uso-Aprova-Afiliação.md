@@ -37,7 +37,7 @@ Tela 2 - Perfil Detalhado do Candidato
 
 *Tela 2.2 -muda situação do candidato a Voluntário para aprovado e armazena
 
-<img width="280" height="600" alt="image" src="https://github.com/user-attachments/assets/40efd867-5791-452d-af94-9564e88b9027" />
+<img width="288" height="599" alt="image" src="https://github.com/user-attachments/assets/f6576887-e9cd-4f21-a1f1-d65ebbdf591b" />
 
 Tela 3 - Definição de Perfil e Recomendações
 
