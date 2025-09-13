@@ -1,5 +1,5 @@
-****# Caso de Solicitação Afiliação - Visão Voluntária
-
+# Caso de Solicitação Afiliação - Visão Voluntária
+**Feito pela Xuanjun Jin(10436456)**
 ## Caso de Uso
 
 <img width="705" height="282" alt="image" src="https://github.com/user-attachments/assets/93d60534-bb07-44b6-a2db-627ca3980859" />
