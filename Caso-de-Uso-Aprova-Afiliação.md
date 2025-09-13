@@ -1,4 +1,5 @@
 # Caso de Uso Aprova Afiliação – Voluntário
+**Feito pela Camila Huang  （RA：10419606）**
 ## Caso de Uso
 <img width="473" height="218" alt="image" src="https://github.com/user-attachments/assets/b42513d5-546f-4327-b256-398d0fc77e73" />
 
