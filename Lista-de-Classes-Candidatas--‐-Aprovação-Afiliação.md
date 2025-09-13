@@ -1,9 +1,13 @@
 Feito por Camila Huang（10419606）
 ## Lista de Classes Candidatas
-Representante RMS
-Plataforma
-Candidato
-Afiliação 
-ONG
-Mensagem
-Credencial de Acesso
+1.Representante RMS
+
+2.Plataforma
+
+3.Candidato
+
+4.Afiliação 
+
+5.ONG
+
+6.Credencial de Acesso
