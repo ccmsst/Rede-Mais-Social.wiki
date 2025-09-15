@@ -3,6 +3,12 @@
 **Feito pela Xuanjun Jin(RA:10436456)** 
 
 1. Candidatos
-2. Plataforma
+2. Sistema
 3. Afiliação
-4. Dados de Formulário
+4. Formulario de Identificação
+5. Formulario de Perfil
+6. TermoCompromisso
+7. ValidacaoEmail
+8. Candidato Juridico
+9. Certidao Negativa
+10. Representante Legal
