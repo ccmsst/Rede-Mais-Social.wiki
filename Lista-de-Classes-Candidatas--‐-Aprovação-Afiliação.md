@@ -1,13 +1,20 @@
 Feito por Camila Huang（10419606）
 ## Lista de Classes Candidatas
-1.Representante RMS
 
-2.Plataforma
+1. Candidato
 
-3.Candidato
+2. Sistema
 
-4.Afiliação 
+3. Email Service
 
-5.ONG
+4. Afiliação
 
-6.Credencial de Acesso
+5. Representante RMS
+
+6. Recomendacao de ONG
+
+7. ONG
+
+8. Campanha
+
+9. Login
