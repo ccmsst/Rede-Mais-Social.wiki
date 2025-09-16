@@ -2,7 +2,7 @@
 
 **Feito pela Xuanjun Jin(RA:10436456)** 
 
-1. Candidatos
+1. Candidato
 2. Sistema
 3. Afiliação
 4. Formulário de Identificação
