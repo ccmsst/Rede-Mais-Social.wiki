@@ -2,7 +2,7 @@
 
 **Feito pela Xuanjun Jin(RA:10436456)** 
 
-1. Candidato
+1. Candidato Físico
 2. Plataforma
 3. Afiliação
 4. Termo de Compromisso
