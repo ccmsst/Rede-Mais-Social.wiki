@@ -1,11 +1,11 @@
 Feito por Camila Huang（10419606）
 ## Lista de Classes Candidatas
 
-1. Candidato
+1. Voluntario
 
-2. Sistema
+2. Plataforma
 
-3. Email Service
+3. Email de conta
 
 4. Afiliação
 
@@ -13,12 +13,23 @@ Feito por Camila Huang（10419606）
 
 6. Recomendação de ONG
 
-7. ONGs
+7. ONG
 
 8. Campanha
 
 9. Login
 
-10. Formulário de Perfil
+10. Perfil
 
-11. Formulário de Identificação
+11. Habilidade
+
+12. Aprovação
+
+13. Candidatos
+
+14. Mensagem
+
+15. Notificação
+
+16. Sistema de Controle
+
