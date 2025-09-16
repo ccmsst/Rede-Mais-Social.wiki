@@ -3,33 +3,31 @@ Feito por Camila Huang（10419606）
 
 1. Voluntario
 
-2. Plataforma
+2. Email de conta
 
-3. Email de conta
+3. Afiliação
 
-4. Afiliação
+4. Representante RMS
 
-5. Representante RMS
+5. Recomendação de ONG
 
-6. Recomendação de ONG
+6. ONG
 
-7. ONG
+7. Campanha
 
-8. Campanha
+8. Login
 
-9. Login
+9. Perfil
 
-10. Perfil
+10. Habilidade
 
-11. Habilidade
+11. Aprovação
 
-12. Aprovação
+12. Candidato
 
-13. Candidatos
+13. Mensagem
 
-14. Mensagem
+14. Notificação
 
-15. Notificação
-
-16. Sistema de Controle
+15. Sistema de Controle
 
