@@ -5,10 +5,10 @@
 1. Candidatos
 2. Sistema
 3. Afiliação
-4. Formulario de Identificação
-5. Formulario de Perfil
+4. Formulário de Identificação
+5. Formulário de Perfil
 6. Termo de Compromisso
-7. Validacao de Email
-8. Candidato Juridico
-9. Certidao Negativa
+7. Validação de Email
+8. Candidato Jurídico
+9. Certidão Negativa
 10. Representante Legal
