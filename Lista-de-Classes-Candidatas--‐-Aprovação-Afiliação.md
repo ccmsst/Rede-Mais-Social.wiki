@@ -11,7 +11,7 @@ Feito por Camila Huang（10419606）
 
 5. Representante RMS
 
-6. Recomendacao de ONG
+6. Recomendação de ONG
 
 7. ONG
 
