@@ -3,6 +3,8 @@
 
 ## Dicionário
 
+Candidato: Indivíduo que faz solicitação.
+
 Voluntário: Indivíduo que teve sua solicitação aceita e passa a atuar oficialmente dentro da Rede Mais Social, podendo participar de projetos, campanhas e atividades sociais.
 
 EmailDeConta: Endereço eletrônico vinculado ao voluntário e utilizado como canal de autenticação e comunicação oficial da plataforma.
