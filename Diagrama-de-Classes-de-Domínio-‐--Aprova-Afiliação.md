@@ -1,6 +1,7 @@
 ## Diagrama de Classes
 
-![Main](https://github.com/user-attachments/assets/14da49c9-3a29-46fe-a3f0-d353dba6ef35)
+
+![Main](https://github.com/user-attachments/assets/8f4b3c23-e932-464c-8d1a-43e649e66dda)
 
 ## Dicionário
 
