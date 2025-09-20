@@ -11,7 +11,7 @@ Afiliação: Registro do pedido de ingresso que será avaliado para decisão fin
 
 RepresentanteRMS: Pessoa da equipe da Rede Mais Social responsável por analisar as solicitações, aprovar ou negar afiliações e indicar organizações parceiras.
 
-RecomendacaoONG: Documento ou registro que formaliza a indicação de uma ONG para participação ou parceria feita pelo representante RMS.
+Recomendacao: Documento ou registro que formaliza a indicação de uma ONG para participação ou parceria feita pelo representante RMS.
 
 ONG: Entidade não governamental cadastrada no sistema que recebe recomendações, voluntários e pode criar campanhas.
 
