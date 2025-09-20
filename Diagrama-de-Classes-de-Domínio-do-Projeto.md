@@ -1,5 +1,7 @@
 ## Diagrama de Classes
 
+![projeto](https://github.com/user-attachments/assets/dfd7fc41-5399-4433-abe2-b245bc200789)
+
 ## Dicionário
 
 CandidatoFísico: Pessoa física que solicita afiliação para atuar como voluntário na Rede Mais Social.
