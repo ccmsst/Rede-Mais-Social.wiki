@@ -6,3 +6,12 @@ Protótipo de Sequência de Telas e lista de classes candidatas de Cenário 2 Ca
 Xuanjun Jin(10436456): 
 
 Protótipo de Sequência de Telas e lista de classes candidatas de Cenário 1 Caso de uso Solicita Afiliação
+
+### Semana 16/09 - 22/09
+Camila Huang(10419606): 
+
+Diagrama de Classes de Domínio de Cenário 2 Caso de uso Aprova Afiliação e Diagrama de Classes de Domínio do Projeto
+
+Xuanjun Jin(10436456): 
+
+Diagrama de Classes de Domínio de Cenário 1 Caso de uso Solicita Afiliação e Diagrama de Classes de Domínio do Projeto
