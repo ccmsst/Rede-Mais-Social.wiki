@@ -7,7 +7,7 @@
 3. Termo de Compromisso
 4. Validação de Email
 5. Candidato Jurídico
-6. Certidões
+6. Certidões Negativas
 7. Representante Legal
 8. Perfil
 9. Habilidade
