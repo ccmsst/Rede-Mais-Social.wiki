@@ -1,4 +1,5 @@
 ## Diagrama de Classes 
-![Business Concept Diagram](https://github.com/user-attachments/assets/c1c1769a-ab59-44f5-a010-2c4a8b445593)
+
+![Business Concept Diagram](https://github.com/user-attachments/assets/89d550b2-0a55-4062-adb7-7e66859a5220)
 
 ## Dicionário
