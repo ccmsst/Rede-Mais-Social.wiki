@@ -51,4 +51,3 @@ Notificação: Alerta automático emitido pela plataforma para chamar atenção 
 SistemaDeControle: Módulo responsável por gerenciar envio de mensagens, disparo de notificações, geração de logins e outros serviços internos da plataforma.
 
 
-## Associação entre Classes
