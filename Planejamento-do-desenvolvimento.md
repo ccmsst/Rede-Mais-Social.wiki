@@ -15,3 +15,12 @@ Diagrama de Classes de Domínio de Cenário 2 Caso de uso Aprova Afiliação e D
 Xuanjun Jin(10436456): 
 
 Diagrama de Classes de Domínio de Cenário 1 Caso de uso Solicita Afiliação e Diagrama de Classes de Domínio do Projeto
+
+### Semana 20/10 - 27/10
+Camila Huang(10419606): 
+
+Diagrama de Classes e Diagrama de Sequência de Cenário 2 Caso de uso Aprova Afiliação 
+
+Xuanjun Jin(10436456): 
+
+Diagrama de Classes e Diagrama de Sequência de Cenário 1 Caso de uso Solicita Afiliação
