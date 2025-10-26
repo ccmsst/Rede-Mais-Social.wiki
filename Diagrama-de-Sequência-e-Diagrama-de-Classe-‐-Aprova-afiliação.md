@@ -1,7 +1,6 @@
 ### Camila Huang  - 10419606
 ## Diagrama de Sequência - Aprova afiliação
-
-![aprovaP (8)](https://github.com/user-attachments/assets/bb9c0bd8-dce4-4b33-adc9-96995301f9a6)
+![aprovaP (9)](https://github.com/user-attachments/assets/9b05e5e9-676f-4a7e-b584-8d78df59ac39)
 
 
 ## Diagrama de Classe ‐ Aprova afiliação
