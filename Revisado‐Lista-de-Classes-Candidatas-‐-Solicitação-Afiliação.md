@@ -10,13 +10,14 @@
 8. Perfil
 9. Habilidade
 10. Interesse
-11. Aceitação
+11. Aceite
 12. Voluntário
 13. Pessoa Física
 14. Pessoa Jurídica
 15. Item do Termo
 16. Termo
 17. Representante da Jurídica
+18. Item de Aceite
 
 ## Versão 1- Lista de Classes Candidatas
 
