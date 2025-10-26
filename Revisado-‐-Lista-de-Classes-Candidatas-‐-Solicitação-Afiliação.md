@@ -6,7 +6,7 @@
 4. Validação de Email
 5. Candidato Jurídica
 6. Certidões Negativas
-7. Representante Legal
+7. Representante da Jurídica
 8. Perfil
 9. Habilidade
 10. Interesse
@@ -16,8 +16,7 @@
 14. Pessoa Jurídica
 15. Item do Termo
 16. Termo
-17. Representante da Jurídica
-18. Item de Aceite
+17. Item de Aceite
 
 ## Versão 1- Lista de Classes Candidatas
 
