@@ -14,7 +14,7 @@ Feito por Camila Huang（10419606）
 
 7. Campanha
 
-8. Login
+8. Interesse
 
 9. Perfil
 
@@ -30,7 +30,6 @@ Feito por Camila Huang（10419606）
 
 15. Perfil Vaga
 
-16. Interesse
 
 
 ## Versão 1- Lista de Classes Candidatas
