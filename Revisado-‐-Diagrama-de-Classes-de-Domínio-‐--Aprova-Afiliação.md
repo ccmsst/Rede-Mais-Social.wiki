@@ -2,8 +2,7 @@
 ## Diagrama de Classes
 
 ### Versão 2 Revisado
-![Diagrama de Classe (2)](https://github.com/user-attachments/assets/9ce5e08f-2c5c-4da0-bb7c-731637b20ecf)
-
+![Diagrama de Classe (3)](https://github.com/user-attachments/assets/5ab98004-b982-4f72-b258-eefdb643d051)
 
 ### Versão 1
 ![Main](https://github.com/user-attachments/assets/8f4b3c23-e932-464c-8d1a-43e649e66dda)
