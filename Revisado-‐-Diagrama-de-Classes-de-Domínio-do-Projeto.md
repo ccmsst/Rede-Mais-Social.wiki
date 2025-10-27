@@ -1,9 +1,14 @@
 ## Diagrama de Classes
+### Versão 2 Revisado
+![solicitaDominio](https://github.com/user-attachments/assets/78ade646-ffde-4b2e-908e-949ea826731e)
 
+### Versão 1
 ![projeto](https://github.com/user-attachments/assets/dfd7fc41-5399-4433-abe2-b245bc200789)
 
 ## Dicionário
+### Versão 2 Revisado
 
+### Versão 1
 CandidatoFísico: Pessoa física que solicita afiliação para atuar como voluntário na Rede Mais Social.
 
 CandidatoJurídico: Pessoa jurídica (empresa, associação ou entidade) que solicita afiliação para participar de projetos ou firmar parcerias.
