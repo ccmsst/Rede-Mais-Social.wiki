@@ -1,3 +1,5 @@
+### CAMILA HUANG 10419606
+### XUANJUN JIN 10436456
 ## Diagrama de Classes
 ### Versão 2 Revisado
 ![solicitaDominio](https://github.com/user-attachments/assets/78ade646-ffde-4b2e-908e-949ea826731e)
