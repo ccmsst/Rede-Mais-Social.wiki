@@ -1,10 +1,10 @@
 **Feito pela Xuanjun Jin(RA:10436456)** 
 ## Versão 2- Lista de Classes Candidatas
-1. Candidato Física
+1. Candidato
 2. Afiliação
-3. Termo de Compromisso
+3. Termo
 4. Validação de Email
-5. Candidato Jurídica
+5. Pessoa
 6. Certidões Negativas
 7. Representante da Jurídica
 8. Perfil
@@ -15,8 +15,7 @@
 13. Pessoa Física
 14. Pessoa Jurídica
 15. Item do Termo
-16. Termo
-17. Item de Aceite
+16. Item de Aceite
 
 ## Versão 1- Lista de Classes Candidatas
 
