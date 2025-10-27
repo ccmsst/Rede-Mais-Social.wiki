@@ -1,10 +1,45 @@
+### Camila Huang 1041960
 ## Diagrama de Classes
 
+### Versão 2 Revisado
+![Diagrama de Classe](https://github.com/user-attachments/assets/b12a8dab-2a47-41bf-82f0-371af70801f6)
 
+### Versão 1
 ![Main](https://github.com/user-attachments/assets/8f4b3c23-e932-464c-8d1a-43e649e66dda)
 
 ## Dicionário
+### Versão 2 Revisado
+Candidato: Indivíduo que faz solicitação.
 
+Voluntário: Indivíduo que teve sua solicitação aceita e passa a atuar oficialmente dentro da Rede Mais Social, podendo participar de projetos, campanhas e atividades sociais.
+
+Afiliação: Registro do pedido de ingresso que será avaliado para decisão final de aprovação ou rejeição por parte da Rede Mais Social.
+
+RepresentanteRMS: Pessoa da equipe da Rede Mais Social responsável por analisar as solicitações, aprovar ou negar afiliações e indicar organizações parceiras.
+
+Recomendacao: Sugestão de ONG e campanhas para um voluntário com base em seu perfil.
+
+ONG: Entidade não governamental cadastrada no sistema que recebe recomendações, voluntários e pode criar campanhas.
+
+Campanha: Evento ou projeto proposto por uma ONG para mobilizar voluntários, captar recursos ou divulgar ações sociais.
+
+Perfil: Conjunto de dados e preferências do voluntário aprovados, que serve para direcionar atividades ou campanhas de acordo com suas características.
+
+Habilidade: Competência, talento ou capacidade específica declarada pelo voluntário em seu perfil, útil para o sistema sugerir oportunidades adequadas.
+
+Interesse: Área, causa ou tipo de atividade que desperta a motivação do voluntário, auxiliando a plataforma na recomendação de campanhas ou ONGs.
+
+Aprovação: Resultado do processo de análise da afiliação, no qual é registrado se o pedido foi aceito ou rejeitado, junto com data e justificativa.
+
+Mensagem: Texto enviado pelo sistema para manter o voluntário informado sobre a situação do seu cadastro, campanhas ou outras comunicações importantes.
+
+Notificação: Alerta gerado automaticamente pelo sistema para chamar a atenção do voluntário a novas ações, como confirmação de aprovação ou início de uma campanha.
+
+Perfil Vaga – Conjunto de características desejadas pela ONG para preencher uma vaga de voluntariado.
+
+Vaga – Oportunidade de voluntariado oferecida por uma ONG.
+
+### Versão 1
 Candidato: Indivíduo que faz solicitação.
 
 Voluntário: Indivíduo que teve sua solicitação aceita e passa a atuar oficialmente dentro da Rede Mais Social, podendo participar de projetos, campanhas e atividades sociais.
