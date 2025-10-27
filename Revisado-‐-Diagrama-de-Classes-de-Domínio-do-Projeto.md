@@ -7,11 +7,37 @@
 
 ## Dicionário
 ### Versão 2 Revisado
-Candidato: Indivíduo que faz solicitação.
+Candidato: Pessoa que solicita afiliação à Rede Mais Social.
 
-Voluntário: Indivíduo que teve sua solicitação aceita e passa a atuar oficialmente dentro da Rede Mais Social, podendo participar de projetos, campanhas e atividades sociais.
+Pessoa: Entidade genérica que representa indivíduos ou organizações que podem participar da plataforma, servindo de base para pessoa física ou jurídica.
 
-Afiliação: Registro do pedido de ingresso que será avaliado para decisão final de aprovação ou rejeição por parte da Rede Mais Social.
+Afiliação: Pedido formal de entrada na Rede Mais Social feito por um candidato (físico ou jurídico).
+
+Termo: Documento que define regras, obrigações e direitos que devem ser aceitos pelo candidato para que a afiliação seja válida.
+
+Aceite: Registro do aceite do Termo de Compromisso por parte do candidato, com data e confirmação.
+
+Item de Aceite: Elemento detalhado que representa o aceite de cada item do termo pelo candidato, garantindo rastreabilidade do consentimento.
+
+Validação: Processo que garante a autenticidade do endereço de e-mail do candidato por meio de token ou link de confirmação.
+
+CertidãoNegativa: Documentos exigidos da Pessoa Jurídica para comprovar a inexistência de pendências legais.
+
+RepresentanteJuridica: Pessoa física que representa a Pessoa Jurídica.
+
+Perfil: Conjunto de informações e preferências do candidato, como habilidades e áreas de interesse.
+
+Habilidade: Competência ou capacidade específica declarada no perfil (ex.: design, ensino, logística).
+
+Interesse: Área ou causa em que o candidato deseja atuar (ex.: educação, saúde, meio ambiente).
+
+ItemTermo: Cada item ou disposição específica que compõe o Termo , descrevendo regras ou obrigações que o candidato deve avaliar e, eventualmente, aceitar.
+
+Voluntario: Pessoa que já foi candidata e, após aprovação, passa a integrar oficialmente a Rede Mais Social para atuar em campanhas.
+
+Pessoa Física: Tipo de pessoa que representa um indivíduo humano participante da plataforma, identificado por CPF e dados pessoais.
+
+Pessoa Jurídica: Tipo de pessoa que representa uma organização ou instituição, identificada por CNPJ e acompanhada de documentação legal.
 
 RepresentanteRMS: Pessoa da equipe da Rede Mais Social responsável por analisar as solicitações, aprovar ou negar afiliações e indicar organizações parceiras.
 
@@ -20,12 +46,6 @@ Recomendacao: Sugestão de ONG e campanhas para um voluntário com base em seu p
 ONG: Entidade não governamental cadastrada no sistema que recebe recomendações, voluntários e pode criar campanhas.
 
 Campanha: Evento ou projeto proposto por uma ONG para mobilizar voluntários, captar recursos ou divulgar ações sociais.
-
-Perfil: Conjunto de dados e preferências do voluntário aprovados, que serve para direcionar atividades ou campanhas de acordo com suas características.
-
-Habilidade: Competência, talento ou capacidade específica declarada pelo voluntário em seu perfil, útil para o sistema sugerir oportunidades adequadas.
-
-Interesse: Área, causa ou tipo de atividade que desperta a motivação do voluntário, auxiliando a plataforma na recomendação de campanhas ou ONGs.
 
 Aprovação: Resultado do processo de análise da afiliação, no qual é registrado se o pedido foi aceito ou rejeitado, junto com data e justificativa.
 
