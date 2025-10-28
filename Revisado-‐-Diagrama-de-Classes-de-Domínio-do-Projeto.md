@@ -2,7 +2,9 @@
 ### XUANJUN JIN 10436456
 ## Diagrama de Classes
 ### Versão 2 Revisado
-![solicitaDominio](https://github.com/user-attachments/assets/78ade646-ffde-4b2e-908e-949ea826731e)
+
+![未命名绘图 (1)](https://github.com/user-attachments/assets/c20f3da9-66cb-458e-9c37-80744765d14d)
+
 
 ### Versão 1
 ![projeto](https://github.com/user-attachments/assets/dfd7fc41-5399-4433-abe2-b245bc200789)
