@@ -1,7 +1,7 @@
 ### Xuanjun Jin 10436456
 ## Diagrama de Classes 
 ### VERSÃO 2 REVISADO
-![solicitaDominio](https://github.com/user-attachments/assets/0539b450-df00-442d-b651-d420edc58101)
+![未命名绘图 (2)](https://github.com/user-attachments/assets/c475e2b5-ce13-45a9-8405-6f59572176aa)
 
 ### VERSÃO 1
 ![Business Concept Diagram](https://github.com/user-attachments/assets/915e8301-9e58-4378-89df-ea67722805f1)
