@@ -1,5 +1,6 @@
 ### CAMILA HUANG 10419606
 ### XUANJUN JIN 10436456
+
 ## Modelo entidade relacionamento originado do Mapeamento de Objetos para o Modelo Relacional do Projeto
 ### MODELO CONEITUAL
 ![projetoSoftware](https://github.com/user-attachments/assets/66fa5d36-1a25-44b6-a4d7-67a2d47d20c3)
