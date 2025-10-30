@@ -24,3 +24,13 @@ Diagrama de Classes e Diagrama de Sequência de Cenário 2 Caso de uso Aprova Af
 Xuanjun Jin(10436456): 
 
 Diagrama de Classes e Diagrama de Sequência de Cenário 1 Caso de uso Solicita Afiliação
+
+
+### Semana 27/10 - 29/10
+Camila Huang(10419606): 
+
+Diagrama de Classes de Domínio revisado de Cenário 2 Caso de uso Aprova Afiliação e de Projeto, MER e Script
+
+Xuanjun Jin(10436456): 
+
+Diagrama de Classes de Domínio revisado de Cenário 1 Caso de uso Solicita Afiliação e de Projeto, MER e Script
