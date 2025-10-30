@@ -19,7 +19,7 @@ Cada classe define as propriedades e comportamentos de um tipo de entidade do si
 
 Atributos e Métodos:
 Os atributos descrevem as características das classes (ex.: nome, e-mail, CPF, status).
-Os métodos definem as ações que as classes executam (ex.: validarEmail(), aprovarCandidato(), atualizarPerfil()).
+Os métodos definem as ações que as classes executam (ex.: validarEmail()
 
 Encapsulamento:
 Foi aplicado para proteger os dados, garantindo que as informações só sejam alteradas por meio de métodos controlados, mantendo a integridade das regras de negócio.
