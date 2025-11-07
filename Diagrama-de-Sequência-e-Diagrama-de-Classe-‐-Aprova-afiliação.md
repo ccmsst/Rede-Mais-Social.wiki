@@ -9,4 +9,9 @@
 
 ## Diagrama de Classe ‐ Aprova afiliação
 
+
+### Versão 2
+![17625556460767805124339883979182](https://github.com/user-attachments/assets/ff6662d1-1a4a-4d89-86bf-673f17c795aa)
+
+### Versão 1
 ![aprovaClasse](https://github.com/user-attachments/assets/dae5086b-b027-4579-93cf-0ca26374d147)
