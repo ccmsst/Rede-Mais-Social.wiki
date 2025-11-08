@@ -8,5 +8,8 @@
 
 
 ## Diagrama de Classe‐ Solicita Afiliação
+### versão 2
+![17625618581524989950744704436682](https://github.com/user-attachments/assets/ab5f3001-a2f0-42f6-870b-4854ea621384)
 
+### versão 1
 ![solicitaClasse](https://github.com/user-attachments/assets/10007f52-207f-4dbc-80ba-4e2b070142b6)
