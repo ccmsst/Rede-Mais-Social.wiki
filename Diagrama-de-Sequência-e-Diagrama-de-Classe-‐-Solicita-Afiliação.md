@@ -1,8 +1,7 @@
 ### Xuanjun Jin - 10436456
 ## Diagrama de Sequência - Solicita afiliação 
 ### versão 2
-![1762557490506156482387762784539](https://github.com/user-attachments/assets/436b1270-468b-4723-88f8-2a7f752eadcf)
-
+![17625605730757963101031695271505](https://github.com/user-attachments/assets/e21a7489-c0f0-434f-9137-f21a6e80f68e)
 
 ### versão 1
 ![solicitaPrincipal (7)](https://github.com/user-attachments/assets/8d029765-bcdd-4477-8e52-62094c92d23f)
