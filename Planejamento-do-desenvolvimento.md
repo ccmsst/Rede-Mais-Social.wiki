@@ -38,4 +38,5 @@ Diagrama de Classes de Domínio revisado de Cenário 1 Caso de uso Solicita Afil
 ### Semana 13/11 - 20/11
 
 Camila Huang(10419606) e Xuanjun Jin(10436456): 
+
 Correção do diagrama de sequência e diagrama de classe de caso de uso Aprova Afiliação
