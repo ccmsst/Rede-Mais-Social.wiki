@@ -40,3 +40,4 @@ Diagrama de Classes de Domínio revisado de Cenário 1 Caso de uso Solicita Afil
 Camila Huang(10419606) e Xuanjun Jin(10436456): 
 
 Correção do diagrama de sequência e diagrama de classe de caso de uso Aprova Afiliação
+Implementação de Aprovação de Afiliação por meio do diagrama de sequência correspondente e Vídeo de Explicação
