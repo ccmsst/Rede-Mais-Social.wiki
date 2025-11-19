@@ -1,6 +1,7 @@
 ### Camila Huang  - 10419606
+
 ## Diagrama de Sequência - Aprova afiliação
-### Versão 3
+### Versão 3 Camila Huang  - 10419606 e Xuanjun Jin - 10436456
 ![aprovaP2 (1)](https://github.com/user-attachments/assets/a0748478-cbd0-4e90-825a-ed50d2cce4cb)
 
 ### Versão 2
@@ -11,6 +12,9 @@
 
 
 ## Diagrama de Classe ‐ Aprova afiliação
+
+### Versão 3 Camila Huang  - 10419606 e Xuanjun Jin - 10436456
+![AprovaC2](https://github.com/user-attachments/assets/8e87f064-debf-47a2-8872-92d68109f30e)
 
 
 ### Versão 2
